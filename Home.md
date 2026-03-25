@@ -1,3 +1,6 @@
+* [Android Kotlin Java](https://github.com/Wailder/pub/wiki/Android-Kotlin-Java)
+* [Arduino](https://github.com/Wailder/pub/wiki/Arduino)
+* [Bitrix](https://github.com/Wailder/pub/wiki/Bitrix)
 * [JS Jquery](https://github.com/Wailder/pub/wiki/JS-Jquery)
 * [Linux](https://github.com/Wailder/pub/wiki/Linux)
 * [PHP](https://github.com/Wailder/pub/wiki/PHP)
